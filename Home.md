@@ -2,5 +2,5 @@ Welcome to the Show Me Blog wiki!
 
 ## 参考网站
 
-- [Jerry Qu](https://imququ.com/)
+- [Jerry Qu](https://imququ.com/post/readme.html)
 - [阮一峰的个人网站](http://www.ruanyifeng.com/home.html)
