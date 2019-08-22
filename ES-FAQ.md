@@ -1,0 +1,2 @@
+- [禁止elasticsearch自动建立index与mapping](https://yuerblog.cc/2018/06/13/prevent-elasticsearch-from-auto-create-index-mapping/)
+- [索引别名和零停机](https://www.elastic.co/guide/cn/elasticsearch/guide/current/index-aliases.html)
